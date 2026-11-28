@@ -1,14 +1,11 @@
 cmake_minimum_required(VERSION 3.20)
 set(CMAKE_CXX_COMPILER "/usr/bin/clang++")
 
-project(LimitOrderBook LANGUAGES CXX)
-
+project(HFTSimulation LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 23)
-set(CMAKE_CXX_STANDARD_REQUIRED VERSION)
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/bin)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-if(NOT EXISTS "${CMAKE_RUNTIME_OUTPUT_DIRECTORY}")
-  file(MAKE_DIRECTORY ${CMAKE_RUNTIME_OUTPUT_DIRECTORY})
-endif()
+enable_testing()
 
-add_executable(${PROJECT_NAME} ${CMAKE_SOURCE_DIR}/src/main.cc)
+add_subdirectory(firmfront)
+add_subdirectory(exchangefront)
