@@ -1,8 +1,6 @@
-#include "server.hh"
 #include "utils.hh"
-#include <memory>
+#include <print>
 int main() {
-  auto svr = std::make_unique<server::Server>("0.0.0.0", 8080);
-  svr->start();
+  std::println("Build Success");
   return 0;
 }

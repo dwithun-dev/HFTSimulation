@@ -1,5 +1,6 @@
-#include <print>
-
+#include <memory>
+#include "server/server.hh"
 int main() {
-    std::println("Build Success");
+  auto server = std::make_unique<server::Server>("", 8080);
+  server->start();
 }

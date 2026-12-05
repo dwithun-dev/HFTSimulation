@@ -1,0 +1,3 @@
+namespace common {
+  class OrderBook {};
+}

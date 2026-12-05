@@ -17,7 +17,6 @@ endif()
 # set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_executable(${PROJECT_NAME} 
-  ${CMAKE_CURRENT_SOURCE_DIR}/src/server.cc
   ${CMAKE_CURRENT_SOURCE_DIR}/src/main.cc
 )
 target_link_libraries(
